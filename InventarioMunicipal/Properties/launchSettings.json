@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "InventarioMunicipal": {
+      "commandName": "Project",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}

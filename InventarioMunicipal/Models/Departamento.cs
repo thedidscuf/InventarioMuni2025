@@ -1,0 +1,10 @@
+namespace InventarioMunicipal.Models
+{
+    public class Departamento
+    {
+        public int Id { get; set; }
+        public string Nombre { get; set; } = string.Empty;
+        public string Encargado { get; set; } = string.Empty;
+        public string Observaciones { get; set; } = string.Empty;
+    }
+}

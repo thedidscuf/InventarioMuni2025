@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\data\\movimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\data\\movimientorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\data\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\data\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\productodetalleformprofesional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\productodetalleformprofesional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\productodetalleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\productodetalleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\asignarproductoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\asignarproductoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\data\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\data\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\productosformprofesional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\productosformprofesional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\forms\\productosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\forms\\productosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|c:\\users\\davis\\desktop\\okcomputer_dise\u00F1o profesional de inventario\\inventariomunicipal\\data\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC9CE1D-3D1C-4D5B-9B42-7F1D8A7E9D2F}|InventarioMunicipal\\InventarioMunicipal.csproj|solutionrelative:inventariomunicipal\\data\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Program.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Program.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Program.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:23:00.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Data\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\DatabaseConnection.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Data\\DatabaseConnection.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:13:23.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductoDetalleForm.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductoDetalleForm.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\ProductoDetalleForm.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductoDetalleForm.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\ProductoDetalleForm.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAArwDkBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:07:39.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\DashboardForm.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\DashboardForm.cs",
+              "ViewState": "AgIAAPcBAAAAAAAAAAAAAAMCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:42:30.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\DepartamentoRepository.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Data\\DepartamentoRepository.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\DepartamentoRepository.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Data\\DepartamentoRepository.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAnwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:53:55.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovimientoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\MovimientoRepository.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Data\\MovimientoRepository.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\MovimientoRepository.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Data\\MovimientoRepository.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAADgv2UAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:55:43.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductoDetalleFormProfesional.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductoDetalleFormProfesional.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\ProductoDetalleFormProfesional.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductoDetalleFormProfesional.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\ProductoDetalleFormProfesional.cs",
+              "ViewState": "AgIAAIgBAAAAAAAAAIA8wJIBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:57:25.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AsignarProductoForm.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\AsignarProductoForm.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\AsignarProductoForm.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\AsignarProductoForm.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\AsignarProductoForm.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAArwLMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:07:15.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Data\\ProductoRepository.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Data\\ProductoRepository.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Data\\ProductoRepository.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAA0wHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:06:14.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportesForm.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ReportesForm.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\ReportesForm.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ReportesForm.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\ReportesForm.cs",
+              "ViewState": "AgIAANMBAAAAAAAAAAArwOABAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:57:14.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductosForm.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductosForm.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\ProductosForm.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductosForm.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\ProductosForm.cs",
+              "ViewState": "AgIAAIgBAAAAAAAAAAAUwG4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:44:54.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductosFormProfesional.cs",
+              "DocumentMoniker": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductosFormProfesional.cs",
+              "RelativeDocumentMoniker": "InventarioMunicipal\\Forms\\ProductosFormProfesional.cs",
+              "ToolTip": "C:\\Users\\davis\\Desktop\\OKComputer_Dise\u00F1o Profesional de Inventario\\InventarioMunicipal\\Forms\\ProductosFormProfesional.cs",
+              "RelativeToolTip": "InventarioMunicipal\\Forms\\ProductosFormProfesional.cs",
+              "ViewState": "AgIAAO8CAAAAAAAAAAAkwCACAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:44:49.573Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
